@@ -1,0 +1,9 @@
+{
+  "notificationId": "c764f8cc",
+  "taId": "TA002",
+  "type": "STATUS_UPDATE",
+  "content": "Your application for 11111 has been moved back to pending review.",
+  "relatedApplicationId": "77f03160-c76f-479d-a178-9f5cfa04c654",
+  "createdAt": "2026-05-23 15:43:48",
+  "isRead": false
+}
